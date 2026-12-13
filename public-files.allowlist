@@ -17,6 +17,9 @@ assets/conversation-to-markdown-hero.jpg
 background.js
 biome.json
 content.js
+docs/agents/design.md
+docs/agents/releases.md
+docs/agents/testing.md
 docs/how-to/install.md
 docs/how-to/publish.md
 docs/reference/releases/1.6.9-closeout.md

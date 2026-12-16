@@ -353,7 +353,7 @@ async function collectSidebarConversations(options) {
     // Drain every pending control in this round, not one per round: a long
     // project needs many pages, and the walk otherwise reaches the bottom and
     // stops while pages it never asked for are still hidden. Measured on
-    // production: one-per-round found 158 of Aether's 235 conversations.
+    // production: one-per-round found 158 of a large project's 235 conversations.
     // Reset per round: the counter is a guard against one wedged control, not a
     // budget for the whole walk. Left cumulative, two barren clicks anywhere
     // silenced every later "Show more" — which is how a run with five projects

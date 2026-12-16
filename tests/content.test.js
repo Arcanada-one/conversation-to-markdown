@@ -3003,7 +3003,7 @@ test('a title is not truncated at a coincidental prefix', () => {
   const inProject = {
     getAttribute(name) {
       if (name === 'href') return '/g/g-p-abc/c/def456';
-      if (name === 'aria-label') return 'Перезапуск nginx, чат в проекте Aether';
+      if (name === 'aria-label') return 'Перезапуск nginx, чат в проекте ExampleProject';
       return null;
     },
     querySelector(sel) {

@@ -5,8 +5,8 @@ import { slugifyTitle } from './export.mjs';
  *  The suffix is a TRANSLATED UI string, so it cannot be matched by its words.
  *  Measured on production with the same account under two browser locales:
  *
- *    en-GB : "Перезапуск nginx, chat in project Aether"
- *    ru-RU : "Перезапуск nginx, чат в проекте Aether"
+ *    en-GB : "Перезапуск nginx, chat in project ExampleProject"
+ *    ru-RU : "Перезапуск nginx, чат в проекте ExampleProject"
  *
  *  A regex for "chat in project" strips the first and misses the second, baking
  *  the project name into every folder name for a Russian-UI user. So the suffix
@@ -94,7 +94,7 @@ function escapeForRegExp(text) {
  *
  *  Read from the sidebar's PROJECT SECTION rather than parsed out of the row's
  *  localized label. The previous version matched ", chat in project (.+)$",
- *  which returns null under a Russian UI (", чат в проекте Aether") — so the
+ *  which returns null under a Russian UI (", чат в проекте ExampleProject") — so the
  *  document.title fallback then kept the "<project> - " prefix and named the
  *  folder after the project. The project row is identified by its href, which
  *  no locale translates. */
